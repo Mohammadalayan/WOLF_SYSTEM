@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { supabase } from "./supabase.js";
-import "./auth.css";
 
 /* ---------- Icons ---------- */
 const Logo = () => (
@@ -99,14 +98,9 @@ export default function Auth() {
   }, []);
 
   // Go to the dashboard. If the router did not leave /auth, reload "/" as a safety net.
-  const goToDashboard = () => {
-    navigate("/", { replace: true });
-    setTimeout(() => {
-      if (window.location.pathname.startsWith("/auth")) {
-        window.location.replace("/");
-      }
-    }, 700);
-  };
+const goToDashboard = () => {
+  navigate("/", { replace: true });
+};
 
   const handleAuth = async (e) => {
     e.preventDefault();
@@ -125,6 +119,7 @@ export default function Auth() {
 
         setLoggedIn(true);
         setMessage("Login successful! Taking you to your dashboard...");
+        
 
         // After login: go straight to the dashboard ("/").
         // The dashboard itself sends you to /profile-setup if you have no profile yet.
