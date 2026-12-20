@@ -4,10 +4,13 @@ import { Link, useNavigate } from "react-router-dom";
 import {
   getTodayTotals,
   getTodayWorkoutVolume,
+  getProgramProgress,
 } from "./Wolfstorage.jsx";
 import { supabase } from "./supabase.js";
 import { calculateFitnessMetrics } from "./fitnessCalculations.jsx";
 import "./fitness.css";
+
+const STORAGE_KEY = "wolf_training_plan";
 
 /* ---------- Icons ---------- */
 
@@ -46,7 +49,6 @@ const User = ({ active }) => (
   <svg width="28" height="28" viewBox="0 0 24 24" fill={active ? "#22e5ff" : "#9fb0c3"} aria-hidden="true">
     <circle cx="12" cy="12" r="11" />
     <circle cx="12" cy="9.5" r="3.6" fill="#0d1626" />
-   
     <path d="M5.5 19c1.3-3 3.8-4.4 6.5-4.4s5.2 1.4 6.5 4.4A10.8 10.8 0 0 1 12 23a10.8 10.8 0 0 1-6.5-4z" fill="#0d1626" />
   </svg>
 );
@@ -74,7 +76,7 @@ const Sparkline = () => (
   </svg>
 );
 
-/* ---------- BMI color helper ---------- */
+/* ---------- Helpers ---------- */
 
 function bmiTone(category) {
   const c = String(category || "").toLowerCase();
@@ -85,6 +87,23 @@ function bmiTone(category) {
   if (c.includes("normal") || c.includes("healthy")) return "good";
 
   return "none";
+}
+
+function readSavedPlan() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY));
+
+    if (!parsed) return null;
+
+    const plan = parsed.selectedProgram || parsed.program || parsed;
+
+    if (!Array.isArray(plan.schedule)) return null;
+
+    return plan;
+  } catch (error) {
+    console.error("SAVED PLAN ERROR:", error);
+    return null;
+  }
 }
 
 /* ---------- Dashboard ---------- */
@@ -108,6 +127,97 @@ export default function FitnessHome({
 
   const [loggingOut, setLoggingOut] = useState(false);
 
+  const [profile, setProfile] = useState(null);
+  const [metrics, setMetrics] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [profileError, setProfileError] = useState("");
+
+  /* ---------- Workout dashboard state ---------- */
+
+  const [savedPlan, setSavedPlan] = useState(readSavedPlan);
+  const [todayVolume, setTodayVolume] = useState(() =>
+    getTodayWorkoutVolume()
+  );
+  const [currentDayIndex, setCurrentDayIndex] = useState(0);
+
+  const hasSavedPlan = Boolean(
+    savedPlan?.schedule?.length
+  );
+
+  const currentWorkoutDay = hasSavedPlan
+    ? savedPlan.schedule[currentDayIndex]
+    : null;
+
+  const plannedExerciseCount =
+    currentWorkoutDay?.exercises?.length || 0;
+
+  /* ---------- Refresh workout data ---------- */
+
+  useEffect(() => {
+    function refreshWorkoutData() {
+      const plan = readSavedPlan();
+
+      setSavedPlan(plan);
+      setTodayVolume(getTodayWorkoutVolume());
+
+      if (plan?.id && Array.isArray(plan.schedule) && plan.schedule.length > 0) {
+        const progress = getProgramProgress(
+          plan.id,
+          plan.schedule.length
+        );
+
+        const nextIndex = Number.isInteger(progress?.nextDayIndex)
+          ? progress.nextDayIndex
+          : 0;
+
+        setCurrentDayIndex(
+          Math.max(
+            0,
+            Math.min(nextIndex, plan.schedule.length - 1)
+          )
+        );
+      } else {
+        setCurrentDayIndex(0);
+      }
+    }
+
+    refreshWorkoutData();
+
+    window.addEventListener(
+      "wolf:workout-updated",
+      refreshWorkoutData
+    );
+
+    window.addEventListener(
+      "storage",
+      refreshWorkoutData
+    );
+
+    window.addEventListener(
+      "focus",
+      refreshWorkoutData
+    );
+
+    return () => {
+      window.removeEventListener(
+        "wolf:workout-updated",
+        refreshWorkoutData
+      );
+
+      window.removeEventListener(
+        "storage",
+        refreshWorkoutData
+      );
+
+      window.removeEventListener(
+        "focus",
+        refreshWorkoutData
+      );
+    };
+  }, []);
+
+  /* ---------- Logout ---------- */
+
   async function handleLogout() {
     if (loggingOut) return;
 
@@ -115,7 +225,9 @@ export default function FitnessHome({
 
     try {
       const { error } = await supabase.auth.signOut();
+
       if (error) throw error;
+
       navigate("/auth", { replace: true });
     } catch (error) {
       console.error("LOGOUT ERROR:", error);
@@ -123,11 +235,6 @@ export default function FitnessHome({
       setLoggingOut(false);
     }
   }
-
-  const [profile, setProfile] = useState(null);
-  const [metrics, setMetrics] = useState(null);
-  const [loading, setLoading] = useState(true);
-  const [profileError, setProfileError] = useState("");
 
   /* ---------- Load user profile ---------- */
 
@@ -150,9 +257,7 @@ export default function FitnessHome({
           .eq("user_id", authData.user.id)
           .maybeSingle();
 
-        if (error) {
-          throw error;
-        }
+        if (error) throw error;
 
         if (!data) {
           navigate("/profile-setup", { replace: true });
@@ -188,10 +293,6 @@ export default function FitnessHome({
   /* ---------- Food Tracker ---------- */
 
   const totals = getTodayTotals();
-
-  /* ---------- Workout Tracker ---------- */
-
-  const todayVolume = getTodayWorkoutVolume();
 
   /* ---------- Dynamic calorie goal ---------- */
 
@@ -290,66 +391,79 @@ export default function FitnessHome({
 
           {/* Top bar */}
 
-    <header className="fh-top">
-              <div className="fh-user-info">
-                <Link
-                  to="/profile-setup"
-                  className="fh-avatar"
-                  aria-label="Edit profile"
-                >
-                  {profile?.full_name?.trim()?.charAt(0).toUpperCase() || "W"}
-                </Link>
+          <header className="fh-top">
+            <div className="fh-user-info">
+              <Link
+                to="/profile-setup"
+                className="fh-avatar"
+                aria-label="Edit profile"
+              >
+                {profile?.full_name?.trim()?.charAt(0).toUpperCase() || "W"}
+              </Link>
 
-                <div className="fh-user-details">
-                  <span className="fh-greeting">WELCOME BACK</span>
-                  <span className="fh-user-name">
-                    {profile?.full_name || "Athlete"}
-                  </span>
-                </div>
+              <div className="fh-user-details">
+                <span className="fh-greeting">
+                  WELCOME BACK
+                </span>
+
+                <span className="fh-user-name">
+                  {profile?.full_name || "Athlete"}
+                </span>
+              </div>
+            </div>
+
+            <div className="fh-header-actions">
+              <div className="fh-streak">
+                <Flame size={20} color="#e8590c" />
+
+                <span>
+                  {streak} DAYS
+                  <br />
+                  DISCIPLINE
+                </span>
               </div>
 
-              <div className="fh-header-actions">
-                <div className="fh-streak">
-                  <Flame size={20} color="#e8590c" />
-                  <span>
-                    {streak} DAYS
-                    <br />
-                    DISCIPLINE
-                  </span>
-                </div>
-
-                <button
-                  type="button"
-                  className="fh-logout"
-                  onClick={handleLogout}
-                  disabled={loggingOut}
-                  aria-label="Log out"
-                >
-                  {loggingOut ? "LOGGING OUT..." : "LOG OUT"}
-                  <span aria-hidden="true">↗</span>
-                </button>
-              </div>
-            </header>
+              <button
+                type="button"
+                className="fh-logout"
+                onClick={handleLogout}
+                disabled={loggingOut}
+                aria-label="Log out"
+              >
+                {loggingOut ? "LOGGING OUT..." : "LOG OUT"}
+                <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </header>
 
           <main className="fh-main">
 
-            {/* 1. Today's workout */}
+            {/* 1. Training plan */}
 
             <section className="fh-card fh-hero">
-              <h1>{workout.title}</h1>
+              <h1>
+                {hasSavedPlan
+                  ? savedPlan.name || "YOUR TRAINING PLAN"
+                  : workout.title}
+              </h1>
 
               <p>
-                {workout.exercises > 0
-                  ? `${workout.minutes} Min / ${workout.exercises} Exercises`
-                  : `${workout.minutes} Min session`}
+                {hasSavedPlan
+                  ? `DAY ${currentDayIndex + 1} · ${
+                      currentWorkoutDay?.name || "TRAINING DAY"
+                    } · ${plannedExerciseCount} Exercises`
+                  : "Create your personalized training program"}
               </p>
 
               <Link
-                to="/workout"
+                to={hasSavedPlan ? "/workout" : "/WorkoutPlanner"}
                 className="fh-cta flex items-center justify-center text-center"
                 onClick={() => onNavigate("workout")}
               >
-                START WORKOUT&nbsp; →
+                {hasSavedPlan
+                  ? "START WORKOUT"
+                  : "CREATE YOUR WORKOUT PLAN"}
+                &nbsp; →
               </Link>
             </section>
 
@@ -639,33 +753,31 @@ export default function FitnessHome({
               onClick={() => onNavigate("home")}
             >
               <Home active={activeTab === "home"} />
+
               <span className="fh-tab-label">
                 Home
               </span>
             </Link>
 
             <Link
-              to="/workout"
+              to={hasSavedPlan ? "/workout" : "/WorkoutPlanner"}
               className="fh-tab"
               aria-current={activeTab === "workout" ? "page" : undefined}
               onClick={() => onNavigate("workout")}
             >
               <Dumbbell active={activeTab === "workout"} />
+
               <span className="fh-tab-label">
                 Workout
               </span>
             </Link>
-
-            <button
-              className="fh-tab"
-              aria-current={activeTab === "guide" ? "page" : undefined}
-              onClick={() => onNavigate("guide")}
-            >
-              <Book active={activeTab === "guide"} />
-              <span className="fh-tab-label">
-                Guide
-              </span>
-            </button>
+<Link
+  to="/WorkoutPlanner"
+  className="fh-tab"
+>
+  <Book active={activeTab === "guide"} />
+  <span className="fh-tab-label">Guide</span>
+</Link>
 
             <Link
               to="/profile-setup"
@@ -674,6 +786,7 @@ export default function FitnessHome({
               onClick={() => onNavigate("profile")}
             >
               <User active={activeTab === "profile"} />
+
               <span className="fh-tab-label">
                 Profile
               </span>
