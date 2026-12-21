@@ -1,8 +1,7 @@
 
 import { getSplitsByDays } from "./workoutSplits.js";
 import { getProgramsBySplit } from "./workoutPrograms.js";
-import { getExerciseById } from "./Exercises.js";
-
+import {getExerciseById } from "./Exercises.js";
 const normalize = (value) =>
   String(value).trim().toLowerCase();
 

@@ -13,7 +13,7 @@ import {
   getSetsForSession,
 } from "./Wolfstorage.jsx";
 
-import { getExerciseById } from "./exercises.js";
+import { getExerciseById } from "./Exercises.js";
 
 import "./workout.css";
 
