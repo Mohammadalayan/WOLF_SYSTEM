@@ -6,7 +6,7 @@ import {
   getProgramsForSplit,
 } from "./workoutMatcher.js";
 
-import { getExerciseById } from "./exercises.js";
+import { getExerciseById } from "./Exercises.js";
 import "./workout-planner.css";
 
 const STORAGE_KEY = "wolf_training_plan";
