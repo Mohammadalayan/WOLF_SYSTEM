@@ -1174,3 +1174,267 @@ button.fh-cta { font-family: inherit; }
     font-size: 8px;
   }
 }
+/* =========================================================
+   WOLF DASHBOARD — UI/UX POLISH
+   Append this file's contents to the END of fitness.css
+========================================================= */
+
+.fh-section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 14px;
+}
+
+.fh-section-heading .fh-section-title {
+  margin: 0;
+}
+
+.fh-section-subtitle {
+  margin: 0;
+  color: #8294aa;
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+.fh-card {
+  border: 1px solid rgba(148, 171, 202, 0.10);
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.fh-tile-link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.fh-tile-link:hover {
+  transform: translateY(-3px);
+  border-color: rgba(34, 229, 255, 0.42);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.20);
+}
+
+.fh-tile-link:focus-visible {
+  outline: 2px solid #22e5ff;
+  outline-offset: 4px;
+}
+
+.fh-muscle-guide-card {
+  overflow: hidden;
+  justify-content: space-between;
+  gap: 14px;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(139, 124, 246, 0.17), transparent 42%),
+    linear-gradient(145deg, rgba(20, 35, 58, 0.98), rgba(13, 25, 43, 0.98));
+}
+
+.fh-muscle-guide-card::after {
+  content: "";
+  position: absolute;
+  width: 135px;
+  height: 135px;
+  right: -52px;
+  bottom: -65px;
+  border: 1px solid rgba(34, 229, 255, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.fh-muscle-guide-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.fh-muscle-guide-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  min-height: 25px;
+  border: 1px solid rgba(139, 124, 246, 0.30);
+  border-radius: 8px;
+  color: #b8aaff;
+  background: rgba(139, 124, 246, 0.12);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.10em;
+}
+
+.fh-muscle-guide-card .fh-guide {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 2px 0;
+}
+
+.fh-muscle-guide-art {
+  display: grid;
+  place-items: center;
+  width: 66px;
+  height: 66px;
+  flex: 0 0 66px;
+  border: 1px solid rgba(139, 124, 246, 0.24);
+  border-radius: 18px;
+  background: rgba(139, 124, 246, 0.10);
+}
+
+.fh-muscle-guide-art svg {
+  width: 48px;
+  height: 42px;
+}
+
+.fh-muscle-guide-card .fh-guide-count {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.fh-muscle-guide-card .fh-guide-count strong {
+  color: #f3f7ff;
+  font-size: clamp(20px, 2vw, 26px);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.fh-muscle-guide-card .fh-guide-count span {
+  color: #93a5bb;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+}
+
+.fh-muscle-guide-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 11px;
+  border-top: 1px solid rgba(148, 171, 202, 0.12);
+  color: #9aabc0;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.fh-muscle-guide-arrow {
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  flex: 0 0 29px;
+  border: 1px solid rgba(34, 229, 255, 0.25);
+  border-radius: 9px;
+  color: #22e5ff;
+  background: rgba(34, 229, 255, 0.08);
+  font-size: 17px;
+  transition:
+    transform 180ms ease,
+    background 180ms ease;
+}
+
+.fh-muscle-guide-card:hover .fh-muscle-guide-arrow {
+  transform: translate(2px, -2px);
+  background: rgba(34, 229, 255, 0.15);
+}
+
+/* Keep clickable cards comfortable on touch screens. */
+@media (max-width: 640px) {
+  .fh-tile-link:hover {
+    transform: none;
+  }
+
+  .fh-muscle-guide-footer {
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fh-card,
+  .fh-muscle-guide-arrow {
+    transition: none;
+  }
+}
+
+/* =====================================
+   WOLF BOTTOM NAV - COLOR UPDATE
+===================================== */
+
+.fh-nav {
+  background: rgba(10, 20, 36, 0.96);
+  border-top: 1px solid rgba(34, 229, 255, 0.12);
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.fh-tab {
+  color: #91a4ba;
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
+  border-radius: 14px;
+}
+
+.fh-tab svg {
+  transition:
+    stroke 0.25s ease,
+    fill 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* Page names */
+.fh-tab-label {
+  color: #91a4ba;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: color 0.25s ease;
+}
+
+/* Active page */
+.fh-tab[aria-current="page"] {
+  color: #22e5ff;
+  background: rgba(34, 229, 255, 0.09);
+}
+
+.fh-tab[aria-current="page"] .fh-tab-label {
+  color: #22e5ff;
+  font-weight: 800;
+}
+
+.fh-tab[aria-current="page"] svg {
+  filter: drop-shadow(0 0 6px rgba(34, 229, 255, 0.35));
+}
+
+/* Hover */
+.fh-tab:hover {
+  color: #22e5ff;
+  background: rgba(34, 229, 255, 0.06);
+  transform: translateY(-2px);
+}
+
+.fh-tab:hover .fh-tab-label {
+  color: #22e5ff;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .fh-tab-label {
+    font-size: 11px;
+  }
+}

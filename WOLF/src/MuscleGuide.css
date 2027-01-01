@@ -1056,4 +1056,46 @@
     flex-direction: column;
     gap: 5px;
   }
+}/* BACK TO HOME */
+.wolf-back-home {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 16px;
+
+  color: #c8d8e9;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: 0.25s ease;
+}
+
+.wolf-back-home:hover {
+  color: #22e5ff;
+  background: rgba(34, 229, 255, 0.08);
+  border-color: rgba(34, 229, 255, 0.4);
+  transform: translateX(-3px);
+}
+
+.wolf-back-home i {
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .wolf-muscle-header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .wolf-back-home {
+    width: 100%;
+    order: 3;
+  }
 }

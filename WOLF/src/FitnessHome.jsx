@@ -473,9 +473,15 @@ export default function FitnessHome({
 
               <div className="fh-today">
 
-                <h2 className="fh-section-title">
-                  TODAY
-                </h2>
+                <div className="fh-section-heading">
+                  <h2 className="fh-section-title">
+                    TODAY
+                  </h2>
+
+                  <p className="fh-section-subtitle">
+                    Your daily performance at a glance
+                  </p>
+                </div>
 
                 <div className="fh-grid">
 
@@ -608,27 +614,50 @@ export default function FitnessHome({
                     <Sparkline />
                   </section>
 
-                  {/* Muscle Guide AI */}
+                  {/* Muscle Guide — opens the dedicated 3D anatomy page */}
 
-                  <section className="fh-card fh-tile fh-teal">
-                    <span className="fh-label">
-                      MUSCLE GUIDE AI
-                    </span>
+                  <Link
+                    to="/muscle-guide"
+                    className="fh-card fh-tile fh-teal fh-tile-link fh-muscle-guide-card"
+                    aria-label="Open Muscle Guide and explore the interactive 3D anatomy model"
+                    onClick={() => onNavigate("muscle-guide")}
+                  >
+                    <div className="fh-muscle-guide-top">
+                      <span className="fh-label">
+                        MUSCLE GUIDE
+                      </span>
+
+                      <span className="fh-chip fh-muscle-guide-chip">
+                        3D
+                      </span>
+                    </div>
 
                     <div className="fh-guide">
-                      <MuscleIcon />
+                      <div className="fh-muscle-guide-art">
+                        <MuscleIcon />
+                      </div>
 
                       <div className="fh-guide-count">
-                        <strong>{guidesViewed}</strong>
+                        <strong>Explore</strong>
 
                         <span>
-                          GUIDE
+                          INTERACTIVE
                           <br />
-                          VIEWED
+                          ANATOMY
                         </span>
                       </div>
                     </div>
-                  </section>
+
+                    <div className="fh-muscle-guide-footer">
+                      <span>
+                        Discover muscles, details & exercises
+                      </span>
+
+                      <span className="fh-muscle-guide-arrow" aria-hidden="true">
+                        ↗
+                      </span>
+                    </div>
+                  </Link>
 
                 </div>
               </div>

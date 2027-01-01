@@ -549,6 +549,10 @@ export default function MuscleGuide() {
           <span className="wolf-status-dot" />
           3D ANATOMY
         </div>
+        <a href="/" className="wolf-back-home">
+  <i className="fa-solid fa-arrow-left" />
+  <span>Back to Home</span>
+</a>
       </header>
 
       {/* SEARCH */}
