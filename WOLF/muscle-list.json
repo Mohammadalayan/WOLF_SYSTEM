@@ -1,0 +1,1808 @@
+﻿[
+    {
+        "id":  "rectus_abdominis_r",
+        "base":  "rectus_abdominis",
+        "group":  "abs",
+        "side":  "right",
+        "English":  "Rectus abdominis"
+    },
+    {
+        "id":  "rectus_abdominis_l",
+        "base":  "rectus_abdominis",
+        "group":  "abs",
+        "side":  "left",
+        "English":  "Rectus abdominis"
+    },
+    {
+        "id":  "external_oblique_r",
+        "base":  "external_oblique",
+        "group":  "obliques",
+        "side":  "right",
+        "English":  "External oblique"
+    },
+    {
+        "id":  "external_oblique_l",
+        "base":  "external_oblique",
+        "group":  "obliques",
+        "side":  "left",
+        "English":  "External oblique"
+    },
+    {
+        "id":  "internal_oblique_r",
+        "base":  "internal_oblique",
+        "group":  "obliques",
+        "side":  "right",
+        "English":  "Internal oblique"
+    },
+    {
+        "id":  "internal_oblique_l",
+        "base":  "internal_oblique",
+        "group":  "obliques",
+        "side":  "left",
+        "English":  "Internal oblique"
+    },
+    {
+        "id":  "transversus_abdominis_r",
+        "base":  "transversus_abdominis",
+        "group":  "deep_core",
+        "side":  "right",
+        "English":  "Transversus abdominis"
+    },
+    {
+        "id":  "transversus_abdominis_l",
+        "base":  "transversus_abdominis",
+        "group":  "deep_core",
+        "side":  "left",
+        "English":  "Transversus abdominis"
+    },
+    {
+        "id":  "quadratus_lumborum_r",
+        "base":  "quadratus_lumborum",
+        "group":  "deep_core",
+        "side":  "right",
+        "English":  "Quadratus lumborum"
+    },
+    {
+        "id":  "quadratus_lumborum_l",
+        "base":  "quadratus_lumborum",
+        "group":  "deep_core",
+        "side":  "left",
+        "English":  "Quadratus lumborum"
+    },
+    {
+        "id":  "latissimus_dorsi_r",
+        "base":  "latissimus_dorsi",
+        "group":  "lats",
+        "side":  "right",
+        "English":  "Latissimus dorsi"
+    },
+    {
+        "id":  "latissimus_dorsi_l",
+        "base":  "latissimus_dorsi",
+        "group":  "lats",
+        "side":  "left",
+        "English":  "Latissimus dorsi"
+    },
+    {
+        "id":  "serratus_anterior_r",
+        "base":  "serratus_anterior",
+        "group":  "serratus",
+        "side":  "right",
+        "English":  "Serratus anterior"
+    },
+    {
+        "id":  "serratus_anterior_l",
+        "base":  "serratus_anterior",
+        "group":  "serratus",
+        "side":  "left",
+        "English":  "Serratus anterior"
+    },
+    {
+        "id":  "pectoralis_major_clavicular_r",
+        "base":  "pectoralis_major_clavicular",
+        "group":  "chest",
+        "side":  "right",
+        "English":  "Pectoralis major, clavicular part"
+    },
+    {
+        "id":  "pectoralis_major_clavicular_l",
+        "base":  "pectoralis_major_clavicular",
+        "group":  "chest",
+        "side":  "left",
+        "English":  "Pectoralis major, clavicular part"
+    },
+    {
+        "id":  "pectoralis_major_sternocostal_r",
+        "base":  "pectoralis_major_sternocostal",
+        "group":  "chest",
+        "side":  "right",
+        "English":  "Pectoralis major, sternocostal part"
+    },
+    {
+        "id":  "pectoralis_major_sternocostal_l",
+        "base":  "pectoralis_major_sternocostal",
+        "group":  "chest",
+        "side":  "left",
+        "English":  "Pectoralis major, sternocostal part"
+    },
+    {
+        "id":  "pectoralis_major_abdominal_r",
+        "base":  "pectoralis_major_abdominal",
+        "group":  "chest",
+        "side":  "right",
+        "English":  "Pectoralis major, abdominal part"
+    },
+    {
+        "id":  "pectoralis_major_abdominal_l",
+        "base":  "pectoralis_major_abdominal",
+        "group":  "chest",
+        "side":  "left",
+        "English":  "Pectoralis major, abdominal part"
+    },
+    {
+        "id":  "pectoralis_minor_r",
+        "base":  "pectoralis_minor",
+        "group":  "chest",
+        "side":  "right",
+        "English":  "Pectoralis minor"
+    },
+    {
+        "id":  "pectoralis_minor_l",
+        "base":  "pectoralis_minor",
+        "group":  "chest",
+        "side":  "left",
+        "English":  "Pectoralis minor"
+    },
+    {
+        "id":  "trapezius_middle_r",
+        "base":  "trapezius_middle",
+        "group":  "traps",
+        "side":  "right",
+        "English":  "Trapezius, middle part"
+    },
+    {
+        "id":  "trapezius_middle_l",
+        "base":  "trapezius_middle",
+        "group":  "traps",
+        "side":  "left",
+        "English":  "Trapezius, middle part"
+    },
+    {
+        "id":  "trapezius_lower_r",
+        "base":  "trapezius_lower",
+        "group":  "traps",
+        "side":  "right",
+        "English":  "Trapezius, lower part"
+    },
+    {
+        "id":  "trapezius_lower_l",
+        "base":  "trapezius_lower",
+        "group":  "traps",
+        "side":  "left",
+        "English":  "Trapezius, lower part"
+    },
+    {
+        "id":  "rhomboids_r",
+        "base":  "rhomboids",
+        "group":  "upper_back",
+        "side":  "right",
+        "English":  "Rhomboids"
+    },
+    {
+        "id":  "rhomboids_l",
+        "base":  "rhomboids",
+        "group":  "upper_back",
+        "side":  "left",
+        "English":  "Rhomboids"
+    },
+    {
+        "id":  "teres_major_r",
+        "base":  "teres_major",
+        "group":  "upper_back",
+        "side":  "right",
+        "English":  "Teres major"
+    },
+    {
+        "id":  "teres_major_l",
+        "base":  "teres_major",
+        "group":  "upper_back",
+        "side":  "left",
+        "English":  "Teres major"
+    },
+    {
+        "id":  "erector_spinae_r",
+        "base":  "erector_spinae",
+        "group":  "lower_back",
+        "side":  "right",
+        "English":  "Erector spinae"
+    },
+    {
+        "id":  "erector_spinae_l",
+        "base":  "erector_spinae",
+        "group":  "lower_back",
+        "side":  "left",
+        "English":  "Erector spinae"
+    },
+    {
+        "id":  "deep_spinal_muscles_r",
+        "base":  "deep_spinal_muscles",
+        "group":  "lower_back",
+        "side":  "right",
+        "English":  "Deep spinal muscles (multifidus group)"
+    },
+    {
+        "id":  "deep_spinal_muscles_l",
+        "base":  "deep_spinal_muscles",
+        "group":  "lower_back",
+        "side":  "left",
+        "English":  "Deep spinal muscles (multifidus group)"
+    },
+    {
+        "id":  "serratus_posterior_inferior_r",
+        "base":  "serratus_posterior_inferior",
+        "group":  "lower_back",
+        "side":  "right",
+        "English":  "Serratus posterior inferior"
+    },
+    {
+        "id":  "serratus_posterior_inferior_l",
+        "base":  "serratus_posterior_inferior",
+        "group":  "lower_back",
+        "side":  "left",
+        "English":  "Serratus posterior inferior"
+    },
+    {
+        "id":  "intercostals_r",
+        "base":  "intercostals",
+        "group":  "intercostals",
+        "side":  "right",
+        "English":  "Intercostal muscles"
+    },
+    {
+        "id":  "intercostals_l",
+        "base":  "intercostals",
+        "group":  "intercostals",
+        "side":  "left",
+        "English":  "Intercostal muscles"
+    },
+    {
+        "id":  "sternocleidomastoid_r",
+        "base":  "sternocleidomastoid",
+        "group":  "neck",
+        "side":  "right",
+        "English":  "Sternocleidomastoid"
+    },
+    {
+        "id":  "sternocleidomastoid_l",
+        "base":  "sternocleidomastoid",
+        "group":  "neck",
+        "side":  "left",
+        "English":  "Sternocleidomastoid"
+    },
+    {
+        "id":  "scalenes_r",
+        "base":  "scalenes",
+        "group":  "neck",
+        "side":  "right",
+        "English":  "Scalene muscles"
+    },
+    {
+        "id":  "scalenes_l",
+        "base":  "scalenes",
+        "group":  "neck",
+        "side":  "left",
+        "English":  "Scalene muscles"
+    },
+    {
+        "id":  "levator_scapulae_r",
+        "base":  "levator_scapulae",
+        "group":  "neck",
+        "side":  "right",
+        "English":  "Levator scapulae"
+    },
+    {
+        "id":  "levator_scapulae_l",
+        "base":  "levator_scapulae",
+        "group":  "neck",
+        "side":  "left",
+        "English":  "Levator scapulae"
+    },
+    {
+        "id":  "splenius_r",
+        "base":  "splenius",
+        "group":  "neck",
+        "side":  "right",
+        "English":  "Splenius"
+    },
+    {
+        "id":  "splenius_l",
+        "base":  "splenius",
+        "group":  "neck",
+        "side":  "left",
+        "English":  "Splenius"
+    },
+    {
+        "id":  "semispinalis_capitis_r",
+        "base":  "semispinalis_capitis",
+        "group":  "neck",
+        "side":  "right",
+        "English":  "Semispinalis capitis"
+    },
+    {
+        "id":  "semispinalis_capitis_l",
+        "base":  "semispinalis_capitis",
+        "group":  "neck",
+        "side":  "left",
+        "English":  "Semispinalis capitis"
+    },
+    {
+        "id":  "infrahyoid_muscles_r",
+        "base":  "infrahyoid_muscles",
+        "group":  "neck",
+        "side":  "right",
+        "English":  "Infrahyoid muscles"
+    },
+    {
+        "id":  "infrahyoid_muscles_l",
+        "base":  "infrahyoid_muscles",
+        "group":  "neck",
+        "side":  "left",
+        "English":  "Infrahyoid muscles"
+    },
+    {
+        "id":  "trapezius_upper_r",
+        "base":  "trapezius_upper",
+        "group":  "traps",
+        "side":  "right",
+        "English":  "Trapezius, upper part"
+    },
+    {
+        "id":  "trapezius_upper_l",
+        "base":  "trapezius_upper",
+        "group":  "traps",
+        "side":  "left",
+        "English":  "Trapezius, upper part"
+    },
+    {
+        "id":  "deltoid_anterior_r",
+        "base":  "deltoid_anterior",
+        "group":  "shoulders",
+        "side":  "right",
+        "English":  "Deltoid, front part"
+    },
+    {
+        "id":  "deltoid_anterior_l",
+        "base":  "deltoid_anterior",
+        "group":  "shoulders",
+        "side":  "left",
+        "English":  "Deltoid, front part"
+    },
+    {
+        "id":  "deltoid_lateral_r",
+        "base":  "deltoid_lateral",
+        "group":  "shoulders",
+        "side":  "right",
+        "English":  "Deltoid, middle part"
+    },
+    {
+        "id":  "deltoid_lateral_l",
+        "base":  "deltoid_lateral",
+        "group":  "shoulders",
+        "side":  "left",
+        "English":  "Deltoid, middle part"
+    },
+    {
+        "id":  "deltoid_posterior_r",
+        "base":  "deltoid_posterior",
+        "group":  "shoulders",
+        "side":  "right",
+        "English":  "Deltoid, rear part"
+    },
+    {
+        "id":  "deltoid_posterior_l",
+        "base":  "deltoid_posterior",
+        "group":  "shoulders",
+        "side":  "left",
+        "English":  "Deltoid, rear part"
+    },
+    {
+        "id":  "supraspinatus_r",
+        "base":  "supraspinatus",
+        "group":  "rotator_cuff",
+        "side":  "right",
+        "English":  "Supraspinatus"
+    },
+    {
+        "id":  "supraspinatus_l",
+        "base":  "supraspinatus",
+        "group":  "rotator_cuff",
+        "side":  "left",
+        "English":  "Supraspinatus"
+    },
+    {
+        "id":  "infraspinatus_r",
+        "base":  "infraspinatus",
+        "group":  "rotator_cuff",
+        "side":  "right",
+        "English":  "Infraspinatus"
+    },
+    {
+        "id":  "infraspinatus_l",
+        "base":  "infraspinatus",
+        "group":  "rotator_cuff",
+        "side":  "left",
+        "English":  "Infraspinatus"
+    },
+    {
+        "id":  "teres_minor_r",
+        "base":  "teres_minor",
+        "group":  "rotator_cuff",
+        "side":  "right",
+        "English":  "Teres minor"
+    },
+    {
+        "id":  "teres_minor_l",
+        "base":  "teres_minor",
+        "group":  "rotator_cuff",
+        "side":  "left",
+        "English":  "Teres minor"
+    },
+    {
+        "id":  "subscapularis_r",
+        "base":  "subscapularis",
+        "group":  "rotator_cuff",
+        "side":  "right",
+        "English":  "Subscapularis"
+    },
+    {
+        "id":  "subscapularis_l",
+        "base":  "subscapularis",
+        "group":  "rotator_cuff",
+        "side":  "left",
+        "English":  "Subscapularis"
+    },
+    {
+        "id":  "biceps_brachii_long_r",
+        "base":  "biceps_brachii_long",
+        "group":  "biceps",
+        "side":  "right",
+        "English":  "Biceps brachii, long head"
+    },
+    {
+        "id":  "biceps_brachii_long_l",
+        "base":  "biceps_brachii_long",
+        "group":  "biceps",
+        "side":  "left",
+        "English":  "Biceps brachii, long head"
+    },
+    {
+        "id":  "biceps_brachii_short_r",
+        "base":  "biceps_brachii_short",
+        "group":  "biceps",
+        "side":  "right",
+        "English":  "Biceps brachii, short head"
+    },
+    {
+        "id":  "biceps_brachii_short_l",
+        "base":  "biceps_brachii_short",
+        "group":  "biceps",
+        "side":  "left",
+        "English":  "Biceps brachii, short head"
+    },
+    {
+        "id":  "coracobrachialis_r",
+        "base":  "coracobrachialis",
+        "group":  "biceps",
+        "side":  "right",
+        "English":  "Coracobrachialis"
+    },
+    {
+        "id":  "coracobrachialis_l",
+        "base":  "coracobrachialis",
+        "group":  "biceps",
+        "side":  "left",
+        "English":  "Coracobrachialis"
+    },
+    {
+        "id":  "brachialis_r",
+        "base":  "brachialis",
+        "group":  "biceps",
+        "side":  "right",
+        "English":  "Brachialis"
+    },
+    {
+        "id":  "brachialis_l",
+        "base":  "brachialis",
+        "group":  "biceps",
+        "side":  "left",
+        "English":  "Brachialis"
+    },
+    {
+        "id":  "triceps_long_r",
+        "base":  "triceps_long",
+        "group":  "triceps",
+        "side":  "right",
+        "English":  "Triceps brachii, long head"
+    },
+    {
+        "id":  "triceps_long_l",
+        "base":  "triceps_long",
+        "group":  "triceps",
+        "side":  "left",
+        "English":  "Triceps brachii, long head"
+    },
+    {
+        "id":  "triceps_lateral_r",
+        "base":  "triceps_lateral",
+        "group":  "triceps",
+        "side":  "right",
+        "English":  "Triceps brachii, lateral head"
+    },
+    {
+        "id":  "triceps_lateral_l",
+        "base":  "triceps_lateral",
+        "group":  "triceps",
+        "side":  "left",
+        "English":  "Triceps brachii, lateral head"
+    },
+    {
+        "id":  "triceps_medial_r",
+        "base":  "triceps_medial",
+        "group":  "triceps",
+        "side":  "right",
+        "English":  "Triceps brachii, medial head"
+    },
+    {
+        "id":  "triceps_medial_l",
+        "base":  "triceps_medial",
+        "group":  "triceps",
+        "side":  "left",
+        "English":  "Triceps brachii, medial head"
+    },
+    {
+        "id":  "anconeus_r",
+        "base":  "anconeus",
+        "group":  "triceps",
+        "side":  "right",
+        "English":  "Anconeus"
+    },
+    {
+        "id":  "anconeus_l",
+        "base":  "anconeus",
+        "group":  "triceps",
+        "side":  "left",
+        "English":  "Anconeus"
+    },
+    {
+        "id":  "brachioradialis_r",
+        "base":  "brachioradialis",
+        "group":  "forearm_extensors",
+        "side":  "right",
+        "English":  "Brachioradialis"
+    },
+    {
+        "id":  "brachioradialis_l",
+        "base":  "brachioradialis",
+        "group":  "forearm_extensors",
+        "side":  "left",
+        "English":  "Brachioradialis"
+    },
+    {
+        "id":  "pronator_teres_r",
+        "base":  "pronator_teres",
+        "group":  "forearm_flexors",
+        "side":  "right",
+        "English":  "Pronator teres"
+    },
+    {
+        "id":  "pronator_teres_l",
+        "base":  "pronator_teres",
+        "group":  "forearm_flexors",
+        "side":  "left",
+        "English":  "Pronator teres"
+    },
+    {
+        "id":  "flexor_carpi_radialis_r",
+        "base":  "flexor_carpi_radialis",
+        "group":  "forearm_flexors",
+        "side":  "right",
+        "English":  "Flexor carpi radialis"
+    },
+    {
+        "id":  "flexor_carpi_radialis_l",
+        "base":  "flexor_carpi_radialis",
+        "group":  "forearm_flexors",
+        "side":  "left",
+        "English":  "Flexor carpi radialis"
+    },
+    {
+        "id":  "palmaris_longus_r",
+        "base":  "palmaris_longus",
+        "group":  "forearm_flexors",
+        "side":  "right",
+        "English":  "Palmaris longus"
+    },
+    {
+        "id":  "palmaris_longus_l",
+        "base":  "palmaris_longus",
+        "group":  "forearm_flexors",
+        "side":  "left",
+        "English":  "Palmaris longus"
+    },
+    {
+        "id":  "flexor_carpi_ulnaris_r",
+        "base":  "flexor_carpi_ulnaris",
+        "group":  "forearm_flexors",
+        "side":  "right",
+        "English":  "Flexor carpi ulnaris"
+    },
+    {
+        "id":  "flexor_carpi_ulnaris_l",
+        "base":  "flexor_carpi_ulnaris",
+        "group":  "forearm_flexors",
+        "side":  "left",
+        "English":  "Flexor carpi ulnaris"
+    },
+    {
+        "id":  "flexor_digitorum_superficialis_r",
+        "base":  "flexor_digitorum_superficialis",
+        "group":  "forearm_flexors",
+        "side":  "right",
+        "English":  "Flexor digitorum superficialis"
+    },
+    {
+        "id":  "flexor_digitorum_superficialis_l",
+        "base":  "flexor_digitorum_superficialis",
+        "group":  "forearm_flexors",
+        "side":  "left",
+        "English":  "Flexor digitorum superficialis"
+    },
+    {
+        "id":  "flexor_digitorum_profundus_r",
+        "base":  "flexor_digitorum_profundus",
+        "group":  "forearm_flexors",
+        "side":  "right",
+        "English":  "Flexor digitorum profundus"
+    },
+    {
+        "id":  "flexor_digitorum_profundus_l",
+        "base":  "flexor_digitorum_profundus",
+        "group":  "forearm_flexors",
+        "side":  "left",
+        "English":  "Flexor digitorum profundus"
+    },
+    {
+        "id":  "flexor_pollicis_longus_r",
+        "base":  "flexor_pollicis_longus",
+        "group":  "forearm_flexors",
+        "side":  "right",
+        "English":  "Flexor pollicis longus"
+    },
+    {
+        "id":  "flexor_pollicis_longus_l",
+        "base":  "flexor_pollicis_longus",
+        "group":  "forearm_flexors",
+        "side":  "left",
+        "English":  "Flexor pollicis longus"
+    },
+    {
+        "id":  "pronator_quadratus_r",
+        "base":  "pronator_quadratus",
+        "group":  "forearm_flexors",
+        "side":  "right",
+        "English":  "Pronator quadratus"
+    },
+    {
+        "id":  "pronator_quadratus_l",
+        "base":  "pronator_quadratus",
+        "group":  "forearm_flexors",
+        "side":  "left",
+        "English":  "Pronator quadratus"
+    },
+    {
+        "id":  "extensor_carpi_radialis_longus_r",
+        "base":  "extensor_carpi_radialis_longus",
+        "group":  "forearm_extensors",
+        "side":  "right",
+        "English":  "Extensor carpi radialis longus"
+    },
+    {
+        "id":  "extensor_carpi_radialis_longus_l",
+        "base":  "extensor_carpi_radialis_longus",
+        "group":  "forearm_extensors",
+        "side":  "left",
+        "English":  "Extensor carpi radialis longus"
+    },
+    {
+        "id":  "extensor_carpi_radialis_brevis_r",
+        "base":  "extensor_carpi_radialis_brevis",
+        "group":  "forearm_extensors",
+        "side":  "right",
+        "English":  "Extensor carpi radialis brevis"
+    },
+    {
+        "id":  "extensor_carpi_radialis_brevis_l",
+        "base":  "extensor_carpi_radialis_brevis",
+        "group":  "forearm_extensors",
+        "side":  "left",
+        "English":  "Extensor carpi radialis brevis"
+    },
+    {
+        "id":  "extensor_digitorum_r",
+        "base":  "extensor_digitorum",
+        "group":  "forearm_extensors",
+        "side":  "right",
+        "English":  "Extensor digitorum"
+    },
+    {
+        "id":  "extensor_digitorum_l",
+        "base":  "extensor_digitorum",
+        "group":  "forearm_extensors",
+        "side":  "left",
+        "English":  "Extensor digitorum"
+    },
+    {
+        "id":  "extensor_carpi_ulnaris_r",
+        "base":  "extensor_carpi_ulnaris",
+        "group":  "forearm_extensors",
+        "side":  "right",
+        "English":  "Extensor carpi ulnaris"
+    },
+    {
+        "id":  "extensor_carpi_ulnaris_l",
+        "base":  "extensor_carpi_ulnaris",
+        "group":  "forearm_extensors",
+        "side":  "left",
+        "English":  "Extensor carpi ulnaris"
+    },
+    {
+        "id":  "supinator_r",
+        "base":  "supinator",
+        "group":  "forearm_extensors",
+        "side":  "right",
+        "English":  "Supinator"
+    },
+    {
+        "id":  "supinator_l",
+        "base":  "supinator",
+        "group":  "forearm_extensors",
+        "side":  "left",
+        "English":  "Supinator"
+    },
+    {
+        "id":  "thumb_extensors_r",
+        "base":  "thumb_extensors",
+        "group":  "forearm_extensors",
+        "side":  "right",
+        "English":  "Long thumb muscles (abductor and extensors)"
+    },
+    {
+        "id":  "thumb_extensors_l",
+        "base":  "thumb_extensors",
+        "group":  "forearm_extensors",
+        "side":  "left",
+        "English":  "Long thumb muscles (abductor and extensors)"
+    },
+    {
+        "id":  "gluteus_maximus_r",
+        "base":  "gluteus_maximus",
+        "group":  "glutes",
+        "side":  "right",
+        "English":  "Gluteus maximus"
+    },
+    {
+        "id":  "gluteus_maximus_l",
+        "base":  "gluteus_maximus",
+        "group":  "glutes",
+        "side":  "left",
+        "English":  "Gluteus maximus"
+    },
+    {
+        "id":  "gluteus_medius_r",
+        "base":  "gluteus_medius",
+        "group":  "glutes",
+        "side":  "right",
+        "English":  "Gluteus medius"
+    },
+    {
+        "id":  "gluteus_medius_l",
+        "base":  "gluteus_medius",
+        "group":  "glutes",
+        "side":  "left",
+        "English":  "Gluteus medius"
+    },
+    {
+        "id":  "gluteus_minimus_r",
+        "base":  "gluteus_minimus",
+        "group":  "glutes",
+        "side":  "right",
+        "English":  "Gluteus minimus"
+    },
+    {
+        "id":  "gluteus_minimus_l",
+        "base":  "gluteus_minimus",
+        "group":  "glutes",
+        "side":  "left",
+        "English":  "Gluteus minimus"
+    },
+    {
+        "id":  "tensor_fasciae_latae_r",
+        "base":  "tensor_fasciae_latae",
+        "group":  "hip_abductors",
+        "side":  "right",
+        "English":  "Tensor fasciae latae"
+    },
+    {
+        "id":  "tensor_fasciae_latae_l",
+        "base":  "tensor_fasciae_latae",
+        "group":  "hip_abductors",
+        "side":  "left",
+        "English":  "Tensor fasciae latae"
+    },
+    {
+        "id":  "piriformis_r",
+        "base":  "piriformis",
+        "group":  "hip_rotators",
+        "side":  "right",
+        "English":  "Piriformis"
+    },
+    {
+        "id":  "piriformis_l",
+        "base":  "piriformis",
+        "group":  "hip_rotators",
+        "side":  "left",
+        "English":  "Piriformis"
+    },
+    {
+        "id":  "deep_hip_rotators_r",
+        "base":  "deep_hip_rotators",
+        "group":  "hip_rotators",
+        "side":  "right",
+        "English":  "Deep hip rotators"
+    },
+    {
+        "id":  "deep_hip_rotators_l",
+        "base":  "deep_hip_rotators",
+        "group":  "hip_rotators",
+        "side":  "left",
+        "English":  "Deep hip rotators"
+    },
+    {
+        "id":  "iliacus_r",
+        "base":  "iliacus",
+        "group":  "hip_flexors",
+        "side":  "right",
+        "English":  "Iliacus"
+    },
+    {
+        "id":  "iliacus_l",
+        "base":  "iliacus",
+        "group":  "hip_flexors",
+        "side":  "left",
+        "English":  "Iliacus"
+    },
+    {
+        "id":  "psoas_major_r",
+        "base":  "psoas_major",
+        "group":  "hip_flexors",
+        "side":  "right",
+        "English":  "Psoas major"
+    },
+    {
+        "id":  "psoas_major_l",
+        "base":  "psoas_major",
+        "group":  "hip_flexors",
+        "side":  "left",
+        "English":  "Psoas major"
+    },
+    {
+        "id":  "sartorius_r",
+        "base":  "sartorius",
+        "group":  "hip_flexors",
+        "side":  "right",
+        "English":  "Sartorius"
+    },
+    {
+        "id":  "sartorius_l",
+        "base":  "sartorius",
+        "group":  "hip_flexors",
+        "side":  "left",
+        "English":  "Sartorius"
+    },
+    {
+        "id":  "rectus_femoris_r",
+        "base":  "rectus_femoris",
+        "group":  "quads",
+        "side":  "right",
+        "English":  "Rectus femoris"
+    },
+    {
+        "id":  "rectus_femoris_l",
+        "base":  "rectus_femoris",
+        "group":  "quads",
+        "side":  "left",
+        "English":  "Rectus femoris"
+    },
+    {
+        "id":  "vastus_lateralis_r",
+        "base":  "vastus_lateralis",
+        "group":  "quads",
+        "side":  "right",
+        "English":  "Vastus lateralis"
+    },
+    {
+        "id":  "vastus_lateralis_l",
+        "base":  "vastus_lateralis",
+        "group":  "quads",
+        "side":  "left",
+        "English":  "Vastus lateralis"
+    },
+    {
+        "id":  "vastus_medialis_r",
+        "base":  "vastus_medialis",
+        "group":  "quads",
+        "side":  "right",
+        "English":  "Vastus medialis"
+    },
+    {
+        "id":  "vastus_medialis_l",
+        "base":  "vastus_medialis",
+        "group":  "quads",
+        "side":  "left",
+        "English":  "Vastus medialis"
+    },
+    {
+        "id":  "vastus_intermedius_r",
+        "base":  "vastus_intermedius",
+        "group":  "quads",
+        "side":  "right",
+        "English":  "Vastus intermedius"
+    },
+    {
+        "id":  "vastus_intermedius_l",
+        "base":  "vastus_intermedius",
+        "group":  "quads",
+        "side":  "left",
+        "English":  "Vastus intermedius"
+    },
+    {
+        "id":  "adductor_longus_r",
+        "base":  "adductor_longus",
+        "group":  "adductors",
+        "side":  "right",
+        "English":  "Adductor longus"
+    },
+    {
+        "id":  "adductor_longus_l",
+        "base":  "adductor_longus",
+        "group":  "adductors",
+        "side":  "left",
+        "English":  "Adductor longus"
+    },
+    {
+        "id":  "adductor_brevis_r",
+        "base":  "adductor_brevis",
+        "group":  "adductors",
+        "side":  "right",
+        "English":  "Adductor brevis"
+    },
+    {
+        "id":  "adductor_brevis_l",
+        "base":  "adductor_brevis",
+        "group":  "adductors",
+        "side":  "left",
+        "English":  "Adductor brevis"
+    },
+    {
+        "id":  "adductor_magnus_r",
+        "base":  "adductor_magnus",
+        "group":  "adductors",
+        "side":  "right",
+        "English":  "Adductor magnus"
+    },
+    {
+        "id":  "adductor_magnus_l",
+        "base":  "adductor_magnus",
+        "group":  "adductors",
+        "side":  "left",
+        "English":  "Adductor magnus"
+    },
+    {
+        "id":  "gracilis_r",
+        "base":  "gracilis",
+        "group":  "adductors",
+        "side":  "right",
+        "English":  "Gracilis"
+    },
+    {
+        "id":  "gracilis_l",
+        "base":  "gracilis",
+        "group":  "adductors",
+        "side":  "left",
+        "English":  "Gracilis"
+    },
+    {
+        "id":  "pectineus_r",
+        "base":  "pectineus",
+        "group":  "adductors",
+        "side":  "right",
+        "English":  "Pectineus"
+    },
+    {
+        "id":  "pectineus_l",
+        "base":  "pectineus",
+        "group":  "adductors",
+        "side":  "left",
+        "English":  "Pectineus"
+    },
+    {
+        "id":  "biceps_femoris_long_r",
+        "base":  "biceps_femoris_long",
+        "group":  "hamstrings",
+        "side":  "right",
+        "English":  "Biceps femoris, long head"
+    },
+    {
+        "id":  "biceps_femoris_long_l",
+        "base":  "biceps_femoris_long",
+        "group":  "hamstrings",
+        "side":  "left",
+        "English":  "Biceps femoris, long head"
+    },
+    {
+        "id":  "biceps_femoris_short_r",
+        "base":  "biceps_femoris_short",
+        "group":  "hamstrings",
+        "side":  "right",
+        "English":  "Biceps femoris, short head"
+    },
+    {
+        "id":  "biceps_femoris_short_l",
+        "base":  "biceps_femoris_short",
+        "group":  "hamstrings",
+        "side":  "left",
+        "English":  "Biceps femoris, short head"
+    },
+    {
+        "id":  "semitendinosus_r",
+        "base":  "semitendinosus",
+        "group":  "hamstrings",
+        "side":  "right",
+        "English":  "Semitendinosus"
+    },
+    {
+        "id":  "semitendinosus_l",
+        "base":  "semitendinosus",
+        "group":  "hamstrings",
+        "side":  "left",
+        "English":  "Semitendinosus"
+    },
+    {
+        "id":  "semimembranosus_r",
+        "base":  "semimembranosus",
+        "group":  "hamstrings",
+        "side":  "right",
+        "English":  "Semimembranosus"
+    },
+    {
+        "id":  "semimembranosus_l",
+        "base":  "semimembranosus",
+        "group":  "hamstrings",
+        "side":  "left",
+        "English":  "Semimembranosus"
+    },
+    {
+        "id":  "gastrocnemius_medial_r",
+        "base":  "gastrocnemius_medial",
+        "group":  "calves",
+        "side":  "right",
+        "English":  "Gastrocnemius, medial head"
+    },
+    {
+        "id":  "gastrocnemius_medial_l",
+        "base":  "gastrocnemius_medial",
+        "group":  "calves",
+        "side":  "left",
+        "English":  "Gastrocnemius, medial head"
+    },
+    {
+        "id":  "gastrocnemius_lateral_r",
+        "base":  "gastrocnemius_lateral",
+        "group":  "calves",
+        "side":  "right",
+        "English":  "Gastrocnemius, lateral head"
+    },
+    {
+        "id":  "gastrocnemius_lateral_l",
+        "base":  "gastrocnemius_lateral",
+        "group":  "calves",
+        "side":  "left",
+        "English":  "Gastrocnemius, lateral head"
+    },
+    {
+        "id":  "soleus_r",
+        "base":  "soleus",
+        "group":  "calves",
+        "side":  "right",
+        "English":  "Soleus"
+    },
+    {
+        "id":  "soleus_l",
+        "base":  "soleus",
+        "group":  "calves",
+        "side":  "left",
+        "English":  "Soleus"
+    },
+    {
+        "id":  "popliteus_r",
+        "base":  "popliteus",
+        "group":  "deep_calf",
+        "side":  "right",
+        "English":  "Popliteus"
+    },
+    {
+        "id":  "popliteus_l",
+        "base":  "popliteus",
+        "group":  "deep_calf",
+        "side":  "left",
+        "English":  "Popliteus"
+    },
+    {
+        "id":  "tibialis_posterior_r",
+        "base":  "tibialis_posterior",
+        "group":  "deep_calf",
+        "side":  "right",
+        "English":  "Tibialis posterior"
+    },
+    {
+        "id":  "tibialis_posterior_l",
+        "base":  "tibialis_posterior",
+        "group":  "deep_calf",
+        "side":  "left",
+        "English":  "Tibialis posterior"
+    },
+    {
+        "id":  "flexor_digitorum_longus_r",
+        "base":  "flexor_digitorum_longus",
+        "group":  "deep_calf",
+        "side":  "right",
+        "English":  "Flexor digitorum longus"
+    },
+    {
+        "id":  "flexor_digitorum_longus_l",
+        "base":  "flexor_digitorum_longus",
+        "group":  "deep_calf",
+        "side":  "left",
+        "English":  "Flexor digitorum longus"
+    },
+    {
+        "id":  "flexor_hallucis_longus_r",
+        "base":  "flexor_hallucis_longus",
+        "group":  "deep_calf",
+        "side":  "right",
+        "English":  "Flexor hallucis longus"
+    },
+    {
+        "id":  "flexor_hallucis_longus_l",
+        "base":  "flexor_hallucis_longus",
+        "group":  "deep_calf",
+        "side":  "left",
+        "English":  "Flexor hallucis longus"
+    },
+    {
+        "id":  "tibialis_anterior_r",
+        "base":  "tibialis_anterior",
+        "group":  "shins",
+        "side":  "right",
+        "English":  "Tibialis anterior"
+    },
+    {
+        "id":  "tibialis_anterior_l",
+        "base":  "tibialis_anterior",
+        "group":  "shins",
+        "side":  "left",
+        "English":  "Tibialis anterior"
+    },
+    {
+        "id":  "extensor_digitorum_longus_r",
+        "base":  "extensor_digitorum_longus",
+        "group":  "shins",
+        "side":  "right",
+        "English":  "Extensor digitorum longus"
+    },
+    {
+        "id":  "extensor_digitorum_longus_l",
+        "base":  "extensor_digitorum_longus",
+        "group":  "shins",
+        "side":  "left",
+        "English":  "Extensor digitorum longus"
+    },
+    {
+        "id":  "extensor_hallucis_longus_r",
+        "base":  "extensor_hallucis_longus",
+        "group":  "shins",
+        "side":  "right",
+        "English":  "Extensor hallucis longus"
+    },
+    {
+        "id":  "extensor_hallucis_longus_l",
+        "base":  "extensor_hallucis_longus",
+        "group":  "shins",
+        "side":  "left",
+        "English":  "Extensor hallucis longus"
+    },
+    {
+        "id":  "fibularis_longus_r",
+        "base":  "fibularis_longus",
+        "group":  "peroneals",
+        "side":  "right",
+        "English":  "Fibularis longus"
+    },
+    {
+        "id":  "fibularis_longus_l",
+        "base":  "fibularis_longus",
+        "group":  "peroneals",
+        "side":  "left",
+        "English":  "Fibularis longus"
+    },
+    {
+        "id":  "fibularis_brevis_r",
+        "base":  "fibularis_brevis",
+        "group":  "peroneals",
+        "side":  "right",
+        "English":  "Fibularis brevis"
+    },
+    {
+        "id":  "fibularis_brevis_l",
+        "base":  "fibularis_brevis",
+        "group":  "peroneals",
+        "side":  "left",
+        "English":  "Fibularis brevis"
+    },
+    {
+        "id":  "pelvic_floor_r",
+        "base":  "pelvic_floor",
+        "group":  "deep_core",
+        "side":  "right",
+        "English":  "Pelvic floor"
+    },
+    {
+        "id":  "pelvic_floor_l",
+        "base":  "pelvic_floor",
+        "group":  "deep_core",
+        "side":  "left",
+        "English":  "Pelvic floor"
+    },
+    {
+        "id":  "thenar_muscles_r",
+        "base":  "thenar_muscles",
+        "group":  "hand_muscles",
+        "side":  "right",
+        "English":  "Thenar muscles"
+    },
+    {
+        "id":  "thenar_muscles_l",
+        "base":  "thenar_muscles",
+        "group":  "hand_muscles",
+        "side":  "left",
+        "English":  "Thenar muscles"
+    },
+    {
+        "id":  "adductor_pollicis_r",
+        "base":  "adductor_pollicis",
+        "group":  "hand_muscles",
+        "side":  "right",
+        "English":  "Adductor pollicis"
+    },
+    {
+        "id":  "adductor_pollicis_l",
+        "base":  "adductor_pollicis",
+        "group":  "hand_muscles",
+        "side":  "left",
+        "English":  "Adductor pollicis"
+    },
+    {
+        "id":  "hypothenar_muscles_r",
+        "base":  "hypothenar_muscles",
+        "group":  "hand_muscles",
+        "side":  "right",
+        "English":  "Hypothenar muscles"
+    },
+    {
+        "id":  "hypothenar_muscles_l",
+        "base":  "hypothenar_muscles",
+        "group":  "hand_muscles",
+        "side":  "left",
+        "English":  "Hypothenar muscles"
+    },
+    {
+        "id":  "interossei_hand_r",
+        "base":  "interossei_hand",
+        "group":  "hand_muscles",
+        "side":  "right",
+        "English":  "Interossei of the hand"
+    },
+    {
+        "id":  "interossei_hand_l",
+        "base":  "interossei_hand",
+        "group":  "hand_muscles",
+        "side":  "left",
+        "English":  "Interossei of the hand"
+    },
+    {
+        "id":  "lumbricals_hand_r",
+        "base":  "lumbricals_hand",
+        "group":  "hand_muscles",
+        "side":  "right",
+        "English":  "Lumbricals of the hand"
+    },
+    {
+        "id":  "lumbricals_hand_l",
+        "base":  "lumbricals_hand",
+        "group":  "hand_muscles",
+        "side":  "left",
+        "English":  "Lumbricals of the hand"
+    },
+    {
+        "id":  "abductor_hallucis_r",
+        "base":  "abductor_hallucis",
+        "group":  "foot_muscles",
+        "side":  "right",
+        "English":  "Abductor hallucis"
+    },
+    {
+        "id":  "abductor_hallucis_l",
+        "base":  "abductor_hallucis",
+        "group":  "foot_muscles",
+        "side":  "left",
+        "English":  "Abductor hallucis"
+    },
+    {
+        "id":  "flexor_digitorum_brevis_r",
+        "base":  "flexor_digitorum_brevis",
+        "group":  "foot_muscles",
+        "side":  "right",
+        "English":  "Flexor digitorum brevis"
+    },
+    {
+        "id":  "flexor_digitorum_brevis_l",
+        "base":  "flexor_digitorum_brevis",
+        "group":  "foot_muscles",
+        "side":  "left",
+        "English":  "Flexor digitorum brevis"
+    },
+    {
+        "id":  "little_toe_muscles_r",
+        "base":  "little_toe_muscles",
+        "group":  "foot_muscles",
+        "side":  "right",
+        "English":  "Little-toe muscles"
+    },
+    {
+        "id":  "little_toe_muscles_l",
+        "base":  "little_toe_muscles",
+        "group":  "foot_muscles",
+        "side":  "left",
+        "English":  "Little-toe muscles"
+    },
+    {
+        "id":  "flexor_hallucis_brevis_r",
+        "base":  "flexor_hallucis_brevis",
+        "group":  "foot_muscles",
+        "side":  "right",
+        "English":  "Flexor hallucis brevis"
+    },
+    {
+        "id":  "flexor_hallucis_brevis_l",
+        "base":  "flexor_hallucis_brevis",
+        "group":  "foot_muscles",
+        "side":  "left",
+        "English":  "Flexor hallucis brevis"
+    },
+    {
+        "id":  "adductor_hallucis_r",
+        "base":  "adductor_hallucis",
+        "group":  "foot_muscles",
+        "side":  "right",
+        "English":  "Adductor hallucis"
+    },
+    {
+        "id":  "adductor_hallucis_l",
+        "base":  "adductor_hallucis",
+        "group":  "foot_muscles",
+        "side":  "left",
+        "English":  "Adductor hallucis"
+    },
+    {
+        "id":  "extensor_hallucis_brevis_r",
+        "base":  "extensor_hallucis_brevis",
+        "group":  "foot_muscles",
+        "side":  "right",
+        "English":  "Extensor hallucis brevis"
+    },
+    {
+        "id":  "extensor_hallucis_brevis_l",
+        "base":  "extensor_hallucis_brevis",
+        "group":  "foot_muscles",
+        "side":  "left",
+        "English":  "Extensor hallucis brevis"
+    },
+    {
+        "id":  "interossei_foot_r",
+        "base":  "interossei_foot",
+        "group":  "foot_muscles",
+        "side":  "right",
+        "English":  "Interossei and lumbricals of the foot"
+    },
+    {
+        "id":  "interossei_foot_l",
+        "base":  "interossei_foot",
+        "group":  "foot_muscles",
+        "side":  "left",
+        "English":  "Interossei and lumbricals of the foot"
+    },
+    {
+        "id":  "extensor_digitorum_brevis_r",
+        "base":  "extensor_digitorum_brevis",
+        "group":  "foot_muscles",
+        "side":  "right",
+        "English":  "Extensor digitorum brevis"
+    },
+    {
+        "id":  "extensor_digitorum_brevis_l",
+        "base":  "extensor_digitorum_brevis",
+        "group":  "foot_muscles",
+        "side":  "left",
+        "English":  "Extensor digitorum brevis"
+    },
+    {
+        "id":  "quadratus_plantae_r",
+        "base":  "quadratus_plantae",
+        "group":  "foot_muscles",
+        "side":  "right",
+        "English":  "Quadratus plantae"
+    },
+    {
+        "id":  "quadratus_plantae_l",
+        "base":  "quadratus_plantae",
+        "group":  "foot_muscles",
+        "side":  "left",
+        "English":  "Quadratus plantae"
+    },
+    {
+        "id":  "temporalis_r",
+        "base":  "temporalis",
+        "group":  "chewing_muscles",
+        "side":  "right",
+        "English":  "Temporalis"
+    },
+    {
+        "id":  "temporalis_l",
+        "base":  "temporalis",
+        "group":  "chewing_muscles",
+        "side":  "left",
+        "English":  "Temporalis"
+    },
+    {
+        "id":  "masseter_r",
+        "base":  "masseter",
+        "group":  "chewing_muscles",
+        "side":  "right",
+        "English":  "Masseter"
+    },
+    {
+        "id":  "masseter_l",
+        "base":  "masseter",
+        "group":  "chewing_muscles",
+        "side":  "left",
+        "English":  "Masseter"
+    },
+    {
+        "id":  "medial_pterygoid_r",
+        "base":  "medial_pterygoid",
+        "group":  "chewing_muscles",
+        "side":  "right",
+        "English":  "Medial pterygoid"
+    },
+    {
+        "id":  "medial_pterygoid_l",
+        "base":  "medial_pterygoid",
+        "group":  "chewing_muscles",
+        "side":  "left",
+        "English":  "Medial pterygoid"
+    },
+    {
+        "id":  "lateral_pterygoid_r",
+        "base":  "lateral_pterygoid",
+        "group":  "chewing_muscles",
+        "side":  "right",
+        "English":  "Lateral pterygoid"
+    },
+    {
+        "id":  "lateral_pterygoid_l",
+        "base":  "lateral_pterygoid",
+        "group":  "chewing_muscles",
+        "side":  "left",
+        "English":  "Lateral pterygoid"
+    },
+    {
+        "id":  "frontalis_r",
+        "base":  "frontalis",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Frontalis"
+    },
+    {
+        "id":  "frontalis_l",
+        "base":  "frontalis",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Frontalis"
+    },
+    {
+        "id":  "occipitalis_r",
+        "base":  "occipitalis",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Occipitalis"
+    },
+    {
+        "id":  "occipitalis_l",
+        "base":  "occipitalis",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Occipitalis"
+    },
+    {
+        "id":  "corrugator_supercilii_r",
+        "base":  "corrugator_supercilii",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Corrugator supercilii"
+    },
+    {
+        "id":  "corrugator_supercilii_l",
+        "base":  "corrugator_supercilii",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Corrugator supercilii"
+    },
+    {
+        "id":  "orbicularis_oculi_r",
+        "base":  "orbicularis_oculi",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Orbicularis oculi"
+    },
+    {
+        "id":  "orbicularis_oculi_l",
+        "base":  "orbicularis_oculi",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Orbicularis oculi"
+    },
+    {
+        "id":  "nasalis_r",
+        "base":  "nasalis",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Nasalis"
+    },
+    {
+        "id":  "nasalis_l",
+        "base":  "nasalis",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Nasalis"
+    },
+    {
+        "id":  "levator_labii_superioris_alaeque_nasi_r",
+        "base":  "levator_labii_superioris_alaeque_nasi",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Levator labii superioris alaeque nasi"
+    },
+    {
+        "id":  "levator_labii_superioris_alaeque_nasi_l",
+        "base":  "levator_labii_superioris_alaeque_nasi",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Levator labii superioris alaeque nasi"
+    },
+    {
+        "id":  "levator_labii_superioris_r",
+        "base":  "levator_labii_superioris",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Levator labii superioris"
+    },
+    {
+        "id":  "levator_labii_superioris_l",
+        "base":  "levator_labii_superioris",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Levator labii superioris"
+    },
+    {
+        "id":  "zygomaticus_minor_r",
+        "base":  "zygomaticus_minor",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Zygomaticus minor"
+    },
+    {
+        "id":  "zygomaticus_minor_l",
+        "base":  "zygomaticus_minor",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Zygomaticus minor"
+    },
+    {
+        "id":  "zygomaticus_major_r",
+        "base":  "zygomaticus_major",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Zygomaticus major"
+    },
+    {
+        "id":  "zygomaticus_major_l",
+        "base":  "zygomaticus_major",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Zygomaticus major"
+    },
+    {
+        "id":  "levator_anguli_oris_r",
+        "base":  "levator_anguli_oris",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Levator anguli oris"
+    },
+    {
+        "id":  "levator_anguli_oris_l",
+        "base":  "levator_anguli_oris",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Levator anguli oris"
+    },
+    {
+        "id":  "buccinator_r",
+        "base":  "buccinator",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Buccinator"
+    },
+    {
+        "id":  "buccinator_l",
+        "base":  "buccinator",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Buccinator"
+    },
+    {
+        "id":  "risorius_r",
+        "base":  "risorius",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Risorius"
+    },
+    {
+        "id":  "risorius_l",
+        "base":  "risorius",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Risorius"
+    },
+    {
+        "id":  "depressor_anguli_oris_r",
+        "base":  "depressor_anguli_oris",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Depressor anguli oris"
+    },
+    {
+        "id":  "depressor_anguli_oris_l",
+        "base":  "depressor_anguli_oris",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Depressor anguli oris"
+    },
+    {
+        "id":  "depressor_labii_inferioris_r",
+        "base":  "depressor_labii_inferioris",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Depressor labii inferioris"
+    },
+    {
+        "id":  "depressor_labii_inferioris_l",
+        "base":  "depressor_labii_inferioris",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Depressor labii inferioris"
+    },
+    {
+        "id":  "mentalis_r",
+        "base":  "mentalis",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Mentalis"
+    },
+    {
+        "id":  "mentalis_l",
+        "base":  "mentalis",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Mentalis"
+    },
+    {
+        "id":  "auricular_muscles_r",
+        "base":  "auricular_muscles",
+        "group":  "face_muscles",
+        "side":  "right",
+        "English":  "Auricular muscles"
+    },
+    {
+        "id":  "auricular_muscles_l",
+        "base":  "auricular_muscles",
+        "group":  "face_muscles",
+        "side":  "left",
+        "English":  "Auricular muscles"
+    },
+    {
+        "id":  "extraocular_muscles_r",
+        "base":  "extraocular_muscles",
+        "group":  "eyes",
+        "side":  "right",
+        "English":  "Extra-ocular muscles"
+    },
+    {
+        "id":  "extraocular_muscles_l",
+        "base":  "extraocular_muscles",
+        "group":  "eyes",
+        "side":  "left",
+        "English":  "Extra-ocular muscles"
+    },
+    {
+        "id":  "suprahyoid_muscles_r",
+        "base":  "suprahyoid_muscles",
+        "group":  "neck",
+        "side":  "right",
+        "English":  "Suprahyoid muscles"
+    },
+    {
+        "id":  "suprahyoid_muscles_l",
+        "base":  "suprahyoid_muscles",
+        "group":  "neck",
+        "side":  "left",
+        "English":  "Suprahyoid muscles"
+    },
+    {
+        "id":  "procerus",
+        "base":  "procerus",
+        "group":  "face_muscles",
+        "side":  "midline",
+        "English":  "Procerus"
+    },
+    {
+        "id":  "orbicularis_oris",
+        "base":  "orbicularis_oris",
+        "group":  "face_muscles",
+        "side":  "midline",
+        "English":  "Orbicularis oris"
+    },
+    {
+        "id":  "tongue",
+        "base":  "tongue",
+        "group":  "chewing_muscles",
+        "side":  "midline",
+        "English":  "Tongue"
+    },
+    {
+        "id":  "depressor_septi_nasi",
+        "base":  "depressor_septi_nasi",
+        "group":  "face_muscles",
+        "side":  "midline",
+        "English":  "Depressor septi nasi"
+    }
+]

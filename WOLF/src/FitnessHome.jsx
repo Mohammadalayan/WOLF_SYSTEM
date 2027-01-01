@@ -744,55 +744,7 @@ export default function FitnessHome({
 
           {/* Bottom navigation */}
 
-          <nav className="fh-nav" aria-label="Main">
-
-            <Link
-              to="/"
-              className="fh-tab"
-              aria-current={activeTab === "home" ? "page" : undefined}
-              onClick={() => onNavigate("home")}
-            >
-              <Home active={activeTab === "home"} />
-
-              <span className="fh-tab-label">
-                Home
-              </span>
-            </Link>
-
-            <Link
-              to={hasSavedPlan ? "/workout" : "/WorkoutPlanner"}
-              className="fh-tab"
-              aria-current={activeTab === "workout" ? "page" : undefined}
-              onClick={() => onNavigate("workout")}
-            >
-              <Dumbbell active={activeTab === "workout"} />
-
-              <span className="fh-tab-label">
-                Workout
-              </span>
-            </Link>
-<Link
-  to="/WorkoutPlanner"
-  className="fh-tab"
->
-  <Book active={activeTab === "guide"} />
-  <span className="fh-tab-label">Guide</span>
-</Link>
-
-            <Link
-              to="/profile-setup"
-              className="fh-tab"
-              aria-current={activeTab === "profile" ? "page" : undefined}
-              onClick={() => onNavigate("profile")}
-            >
-              <User active={activeTab === "profile"} />
-
-              <span className="fh-tab-label">
-                Profile
-              </span>
-            </Link>
-
-          </nav>
+         
 
         </div>
       </div>
